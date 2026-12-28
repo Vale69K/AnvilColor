@@ -1,0 +1,6 @@
+name: AnvilColor
+version: '${project.version}'
+main: de.vale.anvilcolor.AnvilColorPlugin
+api-version: '1.21'
+description: Allows paragraph sign color codes and MiniMessage in anvil renames.
+author: Vale
